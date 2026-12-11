@@ -107,21 +107,23 @@ nav{position:sticky;top:0;z-index:30;background:rgba(11,21,48,.9);backdrop-filte
 .fb{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;align-items:start}
 @media(max-width:900px){.fb{grid-template-columns:1fr}.bg2{grid-template-columns:1fr!important}}
 .pp{display:grid;gap:12px}
-.pt{background:#0e1c40;border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative}
-.pt small{color:var(--teal2);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.72rem}
-.pt p{margin:6px 0 10px;font-size:.93rem;color:#dbe6ff;white-space:pre-line}
-.pt button{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 12px;font:600 .82rem var(--fb);cursor:pointer}
-.pt button:hover{border-color:var(--teal)}
-.pt.lock p{filter:blur(6px);user-select:none;pointer-events:none}
-.pt.lock button{display:none}
-.pt.lock:after{content:"Unlock with your email";position:absolute;inset:0;display:grid;place-items:center;font-weight:700;color:var(--gold)}
-form label{display:block;font-weight:600;font-size:.92rem;margin:14px 0 6px}
-input[type=email],select,input[type=text]{width:100%;background:#0b1838;color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:14px;font:500 1rem var(--fb)}
-input:focus,select:focus{border-color:var(--teal);outline:0}
-.chk{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:.88rem;color:var(--mut)}
-.chk input{margin-top:4px;accent-color:var(--teal)}
-.msg{min-height:1.4em;margin-top:10px;font-size:.92rem}
-.msg.err{color:var(--bad)}.msg.ok{color:var(--ok)}
+.pt{position:relative;background:#0e1c40;border:1px solid var(--line);border-radius:16px;padding:20px;overflow:hidden}
+.ph{display:flex;gap:14px;align-items:flex-start}
+.pn{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--gold-ink);font:800 1rem var(--fd);display:grid;place-items:center}
+.pw{flex:1;min-width:0}
+.pt h4{margin:0;font:800 1.12rem var(--fd);letter-spacing:-.01em}
+.pt .use{margin:3px 0 0;font-size:.9rem;color:var(--mut)}
+.pg{flex:none;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal2);background:rgba(20,184,166,.14);border-radius:99px;padding:5px 10px}
+.rows{margin-top:16px;border-top:1px solid var(--line)}
+.rw{display:grid;grid-template-columns:128px 1fr;gap:14px;padding:10px 0;border-bottom:1px solid rgba(36,55,106,.6);font-size:.93rem}
+.rl{font-weight:700;color:var(--teal2);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
+.rv2{color:#dbe6ff;line-height:1.5}
+@media(max-width:520px){.rw{grid-template-columns:1fr;gap:2px}}
+.cp{margin-top:14px;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:9px 16px;font:700 .88rem var(--fb);cursor:pointer}
+.cp:hover{border-color:var(--teal)}
+.pt.lock .rows{filter:blur(5px);user-select:none;pointer-events:none}
+.pt.lock .pg{color:var(--gold);background:rgba(245,166,35,.14)}
+.lk{position:absolute;left:0;right:0;bottom:0;top:78px;display:grid;place-items:center;font:800 1rem var(--fd);color:var(--gold);background:linear-gradient(rgba(11,21,48,.15),rgba(11,21,48,.55));text-align:center;padding:0 16px}
 .hid{display:none!important}
 /* calculator */
 .calc{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;margin-top:34px}
@@ -467,16 +469,40 @@ var pfc=$('#pfc');pfc.onclick=function(){var t=$('#pf').textContent;(navigator.c
 /* freebie prompts */
 var PR=[["Research", "Role: Act as an experienced UX researcher.\nContext: I am building [product] for [users]. I want to understand how they handle [problem] today.\nObjective: Run a 45-minute discovery interview that surfaces real behaviour, not opinions.\nInstructions: Write an interview guide with a warm-up, 10 open questions in a logical order, and follow-up probes for each.\nConstraints: Avoid leading or hypothetical questions. List 3 questions to avoid and explain why.\nOutput format: Sections with timings, numbered questions, and probes as sub-bullets.\nQuality criteria: A new researcher could run the session from this guide alone."], ["Research", "Role: Act as a customer insights analyst.\nContext: Below are anonymised customer comments about [product]: [paste comments].\nObjective: Find the main themes and their likely root causes.\nInstructions: Group the comments into themes. For each theme give a name, a count, one representative quote and a possible root cause.\nConstraints: Use only the comments provided. Mark anything uncertain as [UNSURE]. Do not invent numbers.\nOutput format: A table with theme, count, quote, root cause and confidence.\nQuality criteria: Themes are distinct, and each is backed by evidence a stakeholder can check."], ["Research", "Role: Act as a sceptical researcher who challenges product assumptions.\nContext: We are working on [product or feature] and we believe: [assumption].\nObjective: Find out how this assumption could be wrong before we invest further.\nInstructions: List 8 ways the assumption could be wrong, and a cheap, fast test for each.\nConstraints: Each test must take under two weeks and need little budget. Do not make unsupported claims.\nOutput format: A table with risk, why it matters, cheapest test, and the signal that would change our mind.\nQuality criteria: Each test is specific enough to start next week."], ["Research", "Role: Act as a careful research analyst.\nContext: I need to brief my team on the article or report below: [paste text].\nObjective: Give a fast, reliable summary and show what needs verifying.\nInstructions: Summarise it in 150 words. Then list the 5 claims most worth verifying elsewhere, with a reason for each.\nConstraints: Use only the text provided. Do not add outside facts. Keep any quotation to a short phrase.\nOutput format: One summary paragraph, then a numbered list of claims with reasons.\nQuality criteria: Neutral, accurate, and clear to someone who has not read the source."], ["Strategy", "Role: Act as a product strategist.\nContext: We are positioning [product] against [competitor A] and [competitor B] for [target users].\nObjective: Compare the three products to find gaps and opportunities.\nInstructions: Compare them on target user, pricing model, strengths, weaknesses and positioning.\nConstraints: Label every cell FACT (known and checkable) or GUESS (your inference). Do not invent prices or features.\nOutput format: A comparison table, followed by 3 key takeaways.\nQuality criteria: Guesses are clearly marked so I can verify them before sharing."], ["Strategy", "Role: Act as a demanding board member with experience in [industry].\nContext: I am presenting my strategy for [product]: [summary of strategy].\nObjective: Stress-test the strategy before I present it.\nInstructions: Ask me the 10 toughest questions, one at a time. After each answer I give, critique it and point out weaknesses.\nConstraints: Be direct and constructive. Focus on market, financials, risk and execution.\nOutput format: Ask question 1 only, then wait for my answer.\nQuality criteria: Questions are ones a real board would ask."], ["Requirements", "Role: Act as a senior product manager.\nContext: These are notes from our discussion about [feature]: [paste notes].\nObjective: Turn the notes into a one-page PRD for engineering, design and business stakeholders.\nInstructions: Include the problem, goals, non-goals, users, requirements, success metrics, risks and open questions.\nConstraints: Use only the notes. Mark missing information as [TBD] and list your assumptions.\nOutput format: One page with headings and a requirements table (ID, requirement, priority).\nQuality criteria: Clear, testable, and free of invented detail."], ["Requirements", "Role: Act as a product owner who writes clear backlog items.\nContext: We are building [feature] for [users] in [product].\nObjective: Create user stories the team can estimate and build.\nInstructions: Write 8 stories in the format \"As a [user], I want [action], so that [outcome]\". Give each acceptance criteria in Given / When / Then form. Include 2 error cases.\nConstraints: One outcome per story. Avoid solution detail unless it is necessary.\nOutput format: A numbered list with the criteria as sub-bullets.\nQuality criteria: Each story is independent, testable and small enough for one sprint."], ["Requirements", "Role: Act as a QA lead with a product mindset.\nContext: Feature: [feature]. Users: [users].\nObjective: Surface edge cases and failure scenarios before development starts.\nInstructions: List them grouped by user input, system behaviour, permissions and data.\nConstraints: Keep scenarios realistic and skip far-fetched ones. Flag the 3 highest-risk cases.\nOutput format: A table with group, scenario, expected behaviour and risk (High / Medium / Low).\nQuality criteria: Covers failures the team might not think of on its own."], ["Requirements", "Role: Act as a senior engineer reviewing a PRD.\nContext: The PRD is below: [paste PRD].\nObjective: Find anything that would block or slow down delivery.\nInstructions: Identify unclear requirements, hidden complexity, and missing non-functional needs such as performance, security, privacy, scalability and monitoring.\nConstraints: Reference the specific section for each point. Do not rewrite the PRD.\nOutput format: A table with section, issue, why it matters, and the question to ask the PM.\nQuality criteria: Specific and actionable enough to discuss in a review meeting."]];
 var pp=$('#pp');
+var TT=[['Customer interview guide','Plan a discovery interview that uncovers real behaviour.'],['Feedback themes','Turn raw customer comments into evidence-backed themes.'],['Assumption stress test','Find how a belief could be wrong before you invest.'],['Summarise and verify','Brief your team fast, with claims flagged for checking.'],['Competitor comparison','Compare positioning with facts and guesses kept separate.'],['Board stress test','Rehearse the toughest questions before you present.'],['One-page PRD','Turn discussion notes into a stakeholder-ready PRD.'],['User stories','Write testable backlog items with acceptance criteria.'],['Edge cases','Find failure scenarios before development starts.'],['Engineering review','See your PRD the way a senior engineer will.']];
+var LAB=['Role','Context','Objective','Instructions','Constraints','Output format','Quality criteria'];
+var DUMMY='Unlock the pack to read this section of the prompt and copy it.';
 function drawPrompts(){
  var un=sg('yj_unlocked')==='1';pp.innerHTML='';
  PR.forEach(function(p,k){
-  var d=document.createElement('div');d.className='pt'+((k>2&&!un)?' lock':'');
-  d.innerHTML='<small></small><p></p><button type="button">Copy prompt</button>';
-  d.children[0].textContent=p[0]+' · '+(k+1);d.children[1].textContent=(k>2&&!un)?'This prompt unlocks when you enter your email below to receive the free pack today.':p[1];
-  d.children[2].onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(p[1]):Promise.reject()).then(function(){b.textContent='Copied'},function(){b.textContent='Select and copy manually'});setTimeout(function(){b.textContent='Copy prompt'},1800)};
+  var locked=(k>2&&!un);
+  var d=document.createElement('article');d.className='pt'+(locked?' lock':'');
+  var h=document.createElement('div');h.className='ph';
+  var n=document.createElement('span');n.className='pn';n.textContent=k+1;
+  var tw=document.createElement('div');tw.className='pw';
+  var t=document.createElement('h4');t.textContent=TT[k][0];
+  var u=document.createElement('p');u.className='use';u.textContent=TT[k][1];
+  tw.appendChild(t);tw.appendChild(u);
+  var g=document.createElement('span');g.className='pg';g.textContent=locked?'Locked':p[0];
+  h.appendChild(n);h.appendChild(tw);h.appendChild(g);d.appendChild(h);
+  var rows=document.createElement('div');rows.className='rows';
+  var lines=p[1].split('\n');
+  LAB.forEach(function(lb,i){
+   var line=lines[i]||'';var txt=line.indexOf(': ')>-1?line.slice(line.indexOf(': ')+2):line;
+   var r=document.createElement('div');r.className='rw';
+   var l=document.createElement('span');l.className='rl';l.textContent=lb;
+   var v=document.createElement('span');v.className='rv2';v.textContent=locked?DUMMY:txt;
+   r.appendChild(l);r.appendChild(v);rows.appendChild(r);
+  });
+  d.appendChild(rows);
+  if(locked){var o=document.createElement('div');o.className='lk';o.textContent='Locked: enter your email to unlock';d.appendChild(o)}
+  else{var b=document.createElement('button');b.type='button';b.className='cp';b.textContent='Copy prompt';
+   b.onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(p[1]):Promise.reject()).then(function(){b.textContent='Copied'},function(){b.textContent='Select and copy manually'});setTimeout(function(){b.textContent='Copy prompt'},1800)};
+   d.appendChild(b)}
   pp.appendChild(d);
  });
 }
+if(/[?&]reset=1/.test(location.search)){try{localStorage.removeItem('yj_unlocked');localStorage.removeItem('yj_modal')}catch(e){}}
 drawPrompts();
 /* lead form */
 var f=$('#lead'),fm=$('#fm'),sb=$('#sb');
