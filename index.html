@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI for Product Managers: 3 practical books with working files | Yaja Digital</title>
+<meta name="description" content="Use AI in your PM role, move into AI product management, or get the complete toolkit. Three practical books with prompts, templates, a cost calculator and an evaluation workbook. Take the 2-minute quiz and grab 10 free PM prompts.">
+<meta property="og:title" content="AI for Product Managers: 3 practical books with working files">
+<meta property="og:description" content="Take the 2-minute quiz, get 10 free PM prompts, and pick the book that fits where you are.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1530">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: dark navy page, teal as the quiet accent, gold reserved for buy buttons so the eye always finds the sale. */
+:root{--navy:#0b1530;--navy2:#101d3f;--card:#142347;--line:#24376a;--ink:#eef3ff;--mut:#a9b7d6;--teal:#14b8a6;--teal2:#5eead4;--gold:#f5a623;--gold-ink:#241600;--ok:#4ade80;--bad:#ff8a80;
+--fd:'Bricolage Grotesque',system-ui,sans-serif;--fb:'Source Sans 3',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--ink);font:18px/1.55 var(--fb);-webkit-font-smoothing:antialiased}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+h1,h2,h3{font-family:var(--fd);margin:0;line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(2.2rem,5.6vw,4rem);font-weight:800}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:600}
+p{margin:0}
+a{color:var(--teal2)}
+:focus-visible{outline:3px solid var(--teal2);outline-offset:3px;border-radius:6px}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+.eyebrow{font:600 .8rem/1 var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);margin-bottom:14px}
+.lead{color:var(--mut);font-size:1.12rem;max-width:40em;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:15px 24px;font:700 1.02rem var(--fb);cursor:pointer;text-decoration:none;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.buy{background:var(--gold);color:var(--gold-ink);box-shadow:0 8px 24px -8px rgba(245,166,35,.6)}
+.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.alt:hover{border-color:var(--teal)}
+.teal{background:var(--teal);color:#032b27}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:rgba(11,21,48,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nv{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:800 1.2rem var(--fd);display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--gold-ink);font:800 .8rem var(--fd);display:grid;place-items:center;font-style:normal}
+.nl{display:flex;align-items:center;gap:22px}
+.nl a.t{color:var(--mut);text-decoration:none;font-weight:600;font-size:.95rem}
+.nl a.t:hover{color:var(--ink)}
+.nl .btn{padding:10px 18px;font-size:.95rem}
+@media(max-width:760px){.nl a.t{display:none}}
+/* hero */
+.hero{padding:64px 0 70px;background:radial-gradient(900px 420px at 85% -10%,rgba(20,184,166,.22),transparent),var(--navy)}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+@media(max-width:900px){.hg{grid-template-columns:1fr}}
+.hero h1 em{font-style:normal;color:var(--teal2)}
+.hero .lead{font-size:1.2rem}
+.hb{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:16px 24px;justify-content:start;margin-top:34px}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,auto)}}
+.stat b{display:block;font:800 2rem var(--fd);color:var(--gold);font-variant-numeric:tabular-nums}
+.stat span{font-size:.88rem;color:var(--mut)}
+.term{background:#08112a;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -30px #000}
+.term .tb{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.term .tb i{width:11px;height:11px;border-radius:50%;background:#2a3d73}
+.term .tb span{margin-left:auto;font-size:.75rem;color:var(--mut)}
+.term .tc{padding:18px 20px;font:500 .92rem/1.6 ui-monospace,Menlo,Consolas,monospace;min-height:290px}
+.term .pr{color:var(--teal2)}
+.term .out{color:#dbe6ff;white-space:pre-wrap;margin-top:12px}
+.cur{display:inline-block;width:8px;height:1em;background:var(--teal2);vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.note{font-size:.78rem;color:var(--mut);margin-top:10px}
+/* cards, quiz */
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.quiz{max-width:760px;margin:34px auto 0}
+.qh{display:flex;justify-content:space-between;font-size:.85rem;color:var(--mut);margin-bottom:10px}
+.bar{height:8px;background:#0a1a3f;border-radius:99px;overflow:hidden;margin-bottom:22px}
+.bar b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .35s}
+.qq{font:700 1.35rem/1.25 var(--fd);margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:#0e1c40;color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:14px 16px;font:500 1rem var(--fb);cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover:not(:disabled){border-color:var(--teal);background:#12244f}
+.opt.good{border-color:var(--ok);background:rgba(74,222,128,.12)}
+.opt.bad{border-color:var(--bad);background:rgba(255,138,128,.12)}
+.opt:disabled{cursor:default}
+.exp{margin-top:16px;padding:14px 16px;border-radius:12px;background:#0a1735;border-left:4px solid var(--teal);color:#d3def7;font-size:.97rem}
+.res h3{font:800 1.8rem var(--fd);margin:6px 0 10px}
+.big{font:800 3.4rem var(--fd);color:var(--gold);line-height:1}
+.pill{display:inline-block;background:rgba(20,184,166,.16);color:var(--teal2);border-radius:99px;padding:5px 13px;font-size:.82rem;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+/* books */
+.bg3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+@media(max-width:900px){.bg3{grid-template-columns:1fr;max-width:480px;margin-inline:auto}}
+.bk{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.bk:hover{transform:translateY(-6px);border-color:var(--teal)}
+.bk.best{border:2px solid var(--gold)}
+.tag{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--gold-ink);font-weight:800;font-size:.75rem;padding:6px 12px;border-radius:99px;z-index:2}
+.bk img{width:100%;display:block;aspect-ratio:1}
+.bb{padding:22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.bb ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:#d3def7;font-size:.98rem}
+.bb li{padding-left:26px;position:relative}
+.bb li:before{content:"";position:absolute;left:0;top:.45em;width:14px;height:8px;border-left:3px solid var(--teal2);border-bottom:3px solid var(--teal2);transform:rotate(-45deg) scale(.85)}
+.price{display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:6px}
+.price b{font:800 2.1rem var(--fd)}
+.price span{color:var(--mut);font-size:.85rem}
+.bb .btn{width:100%}
+.for{color:var(--mut);font-size:.92rem}
+/* freebies */
+.fb>.card{position:sticky;top:90px}
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;align-items:start}
+@media(max-width:900px){.fb{grid-template-columns:1fr}}
+.pp{display:grid;gap:12px}
+.pt{background:#0e1c40;border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative}
+.pt small{color:var(--teal2);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.72rem}
+.pt p{margin:6px 0 10px;font-size:.96rem;color:#dbe6ff}
+.pt button{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 12px;font:600 .82rem var(--fb);cursor:pointer}
+.pt button:hover{border-color:var(--teal)}
+.pt.lock p{filter:blur(6px);user-select:none;pointer-events:none}
+.pt.lock button{display:none}
+.pt.lock:after{content:"Unlock with your email";position:absolute;inset:0;display:grid;place-items:center;font-weight:700;color:var(--gold)}
+form label{display:block;font-weight:600;font-size:.92rem;margin:14px 0 6px}
+input[type=email],select,input[type=text]{width:100%;background:#0b1838;color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:14px;font:500 1rem var(--fb)}
+input:focus,select:focus{border-color:var(--teal);outline:0}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:.88rem;color:var(--mut)}
+.chk input{margin-top:4px;accent-color:var(--teal)}
+.msg{min-height:1.4em;margin-top:10px;font-size:.92rem}
+.msg.err{color:var(--bad)}.msg.ok{color:var(--ok)}
+.hid{display:none!important}
+/* calculator */
+.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;margin-top:34px}
+@media(max-width:900px){.calc{grid-template-columns:1fr}}
+.sl{margin-bottom:18px}
+.sl label{display:flex;justify-content:space-between;font-weight:600;margin:0 0 8px;font-size:.95rem}
+.sl label span{color:var(--gold);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.co{background:#08112a;border:1px solid var(--line);border-radius:18px;padding:26px;text-align:center;align-self:start}
+.co .big{font-size:2.8rem}
+.co p{color:var(--mut);font-size:.9rem;margin-top:6px}
+.co hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+/* inside, faq */
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:32px}
+.fl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.fl b{display:block;margin-bottom:4px;font-family:var(--fd)}
+.fl span{color:var(--mut);font-size:.92rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:12px}
+summary{cursor:pointer;font-weight:700;font-size:1.05rem}
+details p{margin-top:10px;color:#d3def7}
+.final{background:linear-gradient(135deg,#0f2a5a,#0b1530 55%,#08382f);border-top:1px solid var(--line);text-align:center}
+.final .lead{margin-inline:auto}
+footer{padding:34px 0 90px;color:var(--mut);font-size:.88rem;border-top:1px solid var(--line)}
+footer a{color:var(--mut)}
+.fx{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+/* sticky bar + modal */
+.stk{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0b1530f2;border-top:1px solid var(--line);padding:10px 16px;display:none;align-items:center;justify-content:space-between;gap:12px;transform:translateY(100%);transition:transform .3s}
+.stk.on{transform:none}
+.stk span{font-weight:700;font-size:.95rem}
+.stk .btn{padding:11px 18px;white-space:nowrap}
+@media(max-width:760px){.stk{display:flex}}
+.mod{position:fixed;inset:0;z-index:60;background:rgba(3,8,22,.8);display:none;place-items:center;padding:18px}
+.mod.on{display:grid}
+.mb{position:relative;max-width:460px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+.x{position:absolute;top:10px;right:12px;background:none;border:0;color:var(--mut);font-size:1.6rem;cursor:pointer}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav><div class="w nv">
+  <a class="logo" href="#top"><i>YJ</i>Yaja Digital</a>
+  <div class="nl"><a class="t" href="#quiz">Find your book</a><a class="t" href="#free">Free prompts</a><a class="t" href="#books">Books</a><a class="t" href="#faq">FAQ</a>
+  <a class="btn buy" href="#books">Get the books</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="w hg">
+  <div>
+    <p class="eyebrow">For product managers</p>
+    <h1>Be the PM your team turns to <em>for AI.</em></h1>
+    <p class="lead">Three practical books with working files. Use AI in your current role this month, move towards AI product management, or get the complete toolkit in one download.</p>
+    <div class="hb">
+      <a class="btn buy" href="#quiz" data-ev="hero-quiz">Take the 2-minute quiz</a>
+      <a class="btn alt" href="#books" data-ev="hero-books">See the three books</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-n="158">0</b><span>pages in the guide</span></div>
+      <div class="stat"><b data-n="60">0</b><span>ready prompts</span></div>
+      <div class="stat"><b data-n="3">0</b><span>projects</span></div>
+      <div class="stat"><b data-n="13">0</b><span>week plan</span></div>
+    </div>
+  </div>
+  <div>
+    <div class="term" aria-hidden="true">
+      <div class="tb"><i></i><i></i><i></i><span>Example from Book 1</span></div>
+      <div class="tc"><div class="pr" id="tp"></div><div class="out" id="to"></div><span class="cur"></span></div>
+    </div>
+    <p class="note">Illustrative example of the style of prompt and output in the books.</p>
+  </div>
+</div></header>
+
+<section id="quiz"><div class="w">
+  <p class="eyebrow">Quiz 1 of 2 · 5 questions</p>
+  <h2>Which book is right for you?</h2>
+  <p class="lead">Answer five quick questions and get a clear recommendation, with the reasons.</p>
+  <div class="card quiz" id="q1" aria-live="polite"></div>
+</div></section>
+
+<section id="free" style="background:var(--navy2)"><div class="w">
+  <p class="eyebrow">Free</p>
+  <h2>10 free prompts for product managers</h2>
+  <p class="lead">Taken from the 60-prompt library in Book 1. Copy the first three now. Enter your email to unlock the other seven.</p>
+  <div class="fb">
+    <div class="pp" id="pp"></div>
+    <div class="card">
+      <h3>Unlock all 10 prompts</h3>
+      <p class="lead" style="font-size:1rem;margin-top:8px">Plus occasional practical AI-for-PM tips. Unsubscribe any time.</p>
+      <form id="lead" action="https://formspree.io/f/xyejkbkb" method="POST" novalidate>
+        <input type="hidden" name="source" value="yajadigital-pm-site">
+        <input type="hidden" name="_subject" value="New lead: Yaja Digital PM site (free prompts)">
+        <input type="hidden" name="quiz_result" id="qr" value="">
+        <label for="em">Your email</label>
+        <input id="em" name="email" type="email" required maxlength="120" autocomplete="email" placeholder="you@company.com">
+        <label for="ro">Your role</label>
+        <select id="ro" name="role"><option>Product manager</option><option>Associate / junior PM</option><option>Senior PM / Group PM</option><option>Product owner</option><option>Aspiring PM</option><option>Other</option></select>
+        <div class="chk"><input type="checkbox" id="cs" name="consent" value="yes" required><label for="cs" style="margin:0;font-weight:400">I agree to receive the free prompts and occasional emails from Yaja Digital. I can unsubscribe at any time.</label></div>
+        <div class="row"><button class="btn buy" type="submit" id="sb">Unlock the free prompts</button></div>
+        <p class="msg" id="fm" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</div></section>
+
+<section id="books"><div class="w">
+  <p class="eyebrow">The books</p>
+  <h2>Pick your starting point</h2>
+  <p class="lead">Each download includes the PDF and the working files that go with it. Pay once and start the same day.</p>
+  <div class="bg3">
+    <article class="bk rv" id="b1">
+      <img src="book1.jpg" alt="Book 1 cover: Use AI in your role" width="560" height="560" loading="lazy">
+      <div class="bb">
+        <h3>Book 1: Use AI in Your Role</h3>
+        <p class="for">For PMs who want to save hours every week, starting now.</p>
+        <ul><li>A 30-day plan, one small habit a day</li><li>Jira and Confluence workflows</li><li>60 tested-style prompts in 7 groups</li><li>Safe-use rules for work data</li><li>A working starter tool for ticket clean-up</li></ul>
+        <div class="price"><b>₹399</b><span>one-time · digital download</span></div>
+        <a class="btn buy" href="https://topmate.io/yaja_digital/2453756?utm_source=yajasite&utm_medium=card&utm_campaign=book1" data-ev="buy-b1">Get Book 1</a>
+      </div>
+    </article>
+    <article class="bk rv" id="b2">
+      <img src="book2.jpg" alt="Book 2 cover: Become an AI product manager" width="560" height="560" loading="lazy">
+      <div class="bb">
+        <h3>Book 2: Become an AI Product Manager</h3>
+        <p class="for">For PMs ready to lead AI features and be taken seriously by engineers.</p>
+        <ul><li>Skills scorecard to find your gaps</li><li>ML, LLM and architecture, explained for PMs</li><li>Requirements, evaluation, launch and responsible AI</li><li>3 projects, enterprise scenarios</li><li>13-week plan, portfolio kit, interview prep</li></ul>
+        <div class="price"><b>₹599</b><span>one-time · PDF + 5 working files</span></div>
+        <a class="btn buy" href="https://topmate.io/yaja_digital/2453760?utm_source=yajasite&utm_medium=card&utm_campaign=book2" data-ev="buy-b2">Get Book 2</a>
+      </div>
+    </article>
+    <article class="bk best rv" id="b3">
+      <span class="tag">COMPLETE PACKAGE</span>
+      <img src="book3.jpg" alt="Book 3 cover: Complete toolkit" width="560" height="560" loading="lazy">
+      <div class="bb">
+        <h3>Book 3: Complete Toolkit</h3>
+        <p class="for">For PMs who want everything: the full path and every template.</p>
+        <ul><li>The full 158-page guide: Book 1 and Book 2 together</li><li>Evaluation workbook and cost calculator</li><li>PRD template, portfolio kit, architecture reference</li><li>The working starter tool</li><li>One download, nothing to piece together</li></ul>
+        <div class="price"><b>₹799</b><span>one-time · everything included</span></div>
+        <a class="btn buy" href="https://topmate.io/yaja_digital/2453762?utm_source=yajasite&utm_medium=card&utm_campaign=book3" data-ev="buy-b3">Get the Complete Toolkit</a>
+      </div>
+    </article>
+  </div>
+  <p class="note" style="text-align:center;margin-top:20px">Practical learning material. No job, promotion or income is promised.</p>
+</div></section>
+
+<section style="background:var(--navy2)" id="calc"><div class="w">
+  <p class="eyebrow">Try it</p>
+  <h2>What will your AI feature cost to run?</h2>
+  <p class="lead">PMs get asked this in every AI planning meeting. Move the sliders. The full cost calculator in Book 2 and Book 3 goes much deeper.</p>
+  <div class="calc">
+    <div class="card">
+      <div class="sl"><label for="c1">Requests per month <span id="v1"></span></label><input id="c1" type="range" min="1000" max="500000" step="1000" value="50000"></div>
+      <div class="sl"><label for="c2">Input tokens per request <span id="v2"></span></label><input id="c2" type="range" min="100" max="6000" step="100" value="1500"></div>
+      <div class="sl"><label for="c3">Output tokens per request <span id="v3"></span></label><input id="c3" type="range" min="50" max="2000" step="50" value="400"></div>
+      <div class="sl"><label for="c4">Price per 1M input tokens (USD) <span id="v4"></span></label><input id="c4" type="range" min="0.1" max="15" step="0.1" value="3"></div>
+      <div class="sl"><label for="c5">Price per 1M output tokens (USD) <span id="v5"></span></label><input id="c5" type="range" min="0.5" max="75" step="0.5" value="15"></div>
+      <p class="note">Example prices only. Check your provider's current price list.</p>
+    </div>
+    <div class="co" aria-live="polite">
+      <p>Estimated model cost per month</p>
+      <div class="big" id="cm">$0</div>
+      <hr>
+      <p>Per 1,000 requests</p><div class="big" style="font-size:1.8rem" id="ck">$0</div>
+      <hr>
+      <p id="ct" style="color:var(--ink)"></p>
+      <a class="btn buy" style="margin-top:18px;width:100%" href="#books" data-ev="calc-cta">Get the full calculator</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="quiz2"><div class="w">
+  <p class="eyebrow">Quiz 2 of 2 · 8 questions</p>
+  <h2>How AI-ready is your product thinking?</h2>
+  <p class="lead">A quick check on the ideas AI product managers use every week. You get an explanation after each answer.</p>
+  <div class="card quiz" id="q2" aria-live="polite"></div>
+</div></section>
+
+<section style="background:var(--navy2)"><div class="w">
+  <p class="eyebrow">What you get</p>
+  <h2>Working files, not just chapters</h2>
+  <div class="files">
+    <div class="fl"><b>AI Product Evaluation Workbook</b><span>Score your AI feature against real examples before you launch.</span></div>
+    <div class="fl"><b>AI Product Cost Calculator</b><span>Model cost per request, per month and per user.</span></div>
+    <div class="fl"><b>AI Feature PRD Template</b><span>A requirements document built for AI features.</span></div>
+    <div class="fl"><b>AI PM Portfolio Kit</b><span>Turn your projects into proof of skill.</span></div>
+    <div class="fl"><b>Architecture Reference</b><span>RAG, agents, APIs and model choice on one page set.</span></div>
+    <div class="fl"><b>Starter Tool</b><span>A working script that cleans up tickets, with a safe preview.</span></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="w" style="max-width:800px">
+  <p class="eyebrow">Questions</p>
+  <h2>Before you buy</h2>
+  <details><summary>Which book should I start with?</summary><p>If you want results at work this month, Book 1. If you want to lead AI features or move into AI product management, Book 2. If you want everything in one download, Book 3. The quiz above recommends one in two minutes.</p></details>
+  <details><summary>Do I need to be technical?</summary><p>No. The books explain machine learning, LLMs and architecture in plain language for product managers. Book 1 needs no coding at all.</p></details>
+  <details><summary>How do I receive the books?</summary><p>You buy through Topmate and download the files after payment. You can read them on any device.</p></details>
+  <details><summary>Will this get me a job or promotion?</summary><p>No one can promise that, and these books do not. They give you skills, templates and a plan. What you do with them is up to you.</p></details>
+  <details><summary>Is the Complete Toolkit just Book 1 plus Book 2?</summary><p>It contains both books in the full 158-page guide, plus the whole toolkit of working files in one download.</p></details>
+  <details><summary>What do you do with my email?</summary><p>It is used to send you the free prompts and occasional practical emails. You can unsubscribe at any time.</p></details>
+</div></section>
+
+<section class="final"><div class="w">
+  <h2>Start this week. Be the PM who already knows how.</h2>
+  <p class="lead">Take the quiz if you are unsure. Or go straight to the book that fits.</p>
+  <div class="row" style="justify-content:center"><a class="btn buy" href="#books" data-ev="final-books">Choose your book</a><a class="btn alt" href="#quiz" data-ev="final-quiz">Take the quiz</a></div>
+</div></section>
+
+<footer><div class="w fx">
+  <div>© <span id="yr"></span> Yaja Digital · Practical AI guides</div>
+  <div><a href="https://topmate.io/yaja_digital" rel="noopener">Topmate store</a> · <a href="https://www.linkedin.com/in/yaja-digital-6a257025a/" rel="noopener">LinkedIn</a> · <a href="https://github.com/yajatraders-AInetizen" rel="noopener">GitHub</a></div>
+</div></footer>
+
+<div class="stk" id="stk"><span>AI for PMs · from ₹399</span><a class="btn buy" href="#books" data-ev="sticky">Get the books</a></div>
+
+<div class="mod" id="mod" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mb">
+  <button class="x" id="mx" aria-label="Close">×</button>
+  <h3 id="mt">Before you go: 10 free PM prompts</h3>
+  <p class="lead" style="font-size:1rem">Copy-ready prompts for research, strategy and PRDs. Free, with your email.</p>
+  <div class="row"><a class="btn buy" href="#free" id="mgo">Get the free prompts</a></div>
+</div></div>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)};
+function sg(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function ss(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+document.getElementById('yr').textContent=new Date().getFullYear();
+var BASE='https://topmate.io/yaja_digital/';
+var BOOKS={
+ b1:{n:'Book 1: Use AI in Your Role',p:'₹399',id:'2453756',why:'You want practical wins at work first. Book 1 gives you a 30-day plan, Jira and Confluence workflows and 60 prompts you can use the same day, with no coding needed.'},
+ b2:{n:'Book 2: Become an AI Product Manager',p:'₹599',id:'2453760',why:'You are aiming to lead AI features. Book 2 covers how ML and LLMs work for PMs, evaluation, launch, three projects, a 13-week plan and interview preparation.'},
+ b3:{n:'Book 3: Complete Toolkit',p:'₹799',id:'2453762',why:'You want the full path and every working file. Book 3 is the complete 158-page guide with the evaluation workbook, cost calculator, PRD template, portfolio kit and starter tool in one download.'}
+};
+function link(k,c){return BASE+BOOKS[k].id+'?utm_source=yajasite&utm_medium=quiz&utm_campaign='+c}
+/* count-up + reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-n]').forEach(function(el){var t=+el.dataset.n,s=0,st=Math.max(1,Math.round(t/40));var iv=setInterval(function(){s+=st;if(s>=t){s=t;clearInterval(iv)}el.textContent=s},30)});
+/* hero typing */
+var P='Turn these meeting notes into a one-page PRD: problem, goals, non-goals, users, requirements, success metrics, risks. Mark gaps as [TBD].';
+var O='PROBLEM\nSupport agents spend 6 minutes per ticket finding the right macro.\n\nGOALS\n- Cut first-response time\n- Keep answer quality steady\n\nNON-GOALS\n- Replacing agents\n\nOPEN QUESTIONS\n- Which tickets are in scope? [TBD]\n- Quality bar for launch? [TBD]';
+var tp=$('#tp'),to=$('#to'),i=0,j=0;
+function typeP(){if(i<P.length){tp.textContent='> '+P.slice(0,++i);setTimeout(typeP,18)}else setTimeout(typeO,500)}
+function typeO(){if(j<O.length){to.textContent=O.slice(0,j+=3);setTimeout(typeO,16)}else setTimeout(function(){i=0;j=0;tp.textContent='';to.textContent='';typeP()},5000)}
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){tp.textContent='> '+P;to.textContent=O}else{typeP()}
+/* generic quiz engine */
+function Quiz(root,items,onDone,opts){
+ var idx=0,state={};
+ function render(){
+  var q=items[idx],pct=Math.round(idx/items.length*100);
+  root.innerHTML='<div class="qh"><span>Question '+(idx+1)+' of '+items.length+'</span><span>'+pct+'%</span></div><div class="bar"><b style="width:'+pct+'%"></b></div><div class="qq"></div><div class="opts"></div><div class="exp hid" role="status"></div><div class="row hid" id="nx"><button class="btn teal" type="button">'+(idx===items.length-1?'See my result':'Next question')+'</button></div>';
+  $('.qq',root).textContent=q.q;
+  var box=$('.opts',root);
+  q.o.forEach(function(t,k){var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=t;b.onclick=function(){pick(k)};box.appendChild(b)});
+  $('#nx button',root).onclick=function(){idx++;if(idx<items.length)render();else onDone(state)};
+ }
+ function pick(k){
+  var q=items[idx],bs=root.querySelectorAll('.opt');
+  bs.forEach(function(b){b.disabled=true});
+  if(opts.graded){
+   bs[q.a].classList.add('good');if(k!==q.a)bs[k].classList.add('bad');
+   state.score=(state.score||0)+(k===q.a?1:0);
+   var e=$('.exp',root);e.textContent=(k===q.a?'Correct. ':'Not quite. ')+q.e;e.classList.remove('hid');
+  }else{
+   bs[k].classList.add('good');
+   var w=q.w[k];for(var key in w){state[key]=(state[key]||0)+w[key]}
+  }
+  $('#nx',root).classList.remove('hid');$('#nx button',root).focus();
+ }
+ render();
+}
+/* Quiz 1: path finder */
+var Q1=[
+ {q:'Where are you today?',o:['A PM who uses AI now and then, and wants to do it better','An experienced PM who wants to lead AI products','New to product management or to AI','I want the whole picture and every template'],w:[{b1:2},{b2:2},{b1:2},{b3:3}]},
+ {q:'What is your main goal for the next 3 months?',o:['Save hours every week on research, specs and tickets','Lead an AI feature or change my role towards AI product management','Prepare for AI PM interviews','Do both: work faster now and grow into AI PM'],w:[{b1:3},{b2:3},{b2:3},{b3:3}]},
+ {q:'How technical are you?',o:['Not technical. I want plain language and no code','I am comfortable with data, APIs and talking to engineers','Somewhere in between'],w:[{b1:2},{b2:2},{b3:1,b1:1}]},
+ {q:'How do you like to learn?',o:['A short daily plan with prompts to try today','Projects I can show in a portfolio','Templates and tools I can reuse at work','All of the above'],w:[{b1:3},{b2:3},{b3:2},{b3:3}]},
+ {q:'How much time can you give each week?',o:['1 to 2 hours','4 to 5 hours','As much as it takes'],w:[{b1:2},{b2:2},{b3:3}]}
+];
+var q1root=$('#q1');
+function startQ1(){Quiz(q1root,Q1,function(s){
+ var best='b3',m=-1;['b1','b2','b3'].forEach(function(k){var v=s[k]||0;if(v>m||(v===m&&k==='b3')){m=v;best=k}});
+ var B=BOOKS[best];ss('yj_quiz1',best);$('#qr').value='Quiz1: '+B.n;
+ q1root.innerHTML='<div class="res"><span class="pill">Your recommended book</span><h3>'+B.n+'</h3><p style="color:#d3def7">'+B.why+'</p><div class="row"><a class="btn buy" href="'+link(best,'quiz1-'+best)+'" data-ev="quiz1-buy-'+best+'">Get it now · '+B.p+'</a><a class="btn alt" href="#free">Get 10 free prompts first</a><button class="btn alt" type="button" id="rt">Retake</button></div></div>';
+ $('#rt').onclick=startQ1;
+},{graded:false})}
+startQ1();
+/* Quiz 2: knowledge */
+var Q2=[
+ {q:'A support chatbot confidently quotes a refund policy that does not exist. What is this called?',o:['Overfitting','Hallucination','Latency','Data drift'],a:1,e:'The model produced fluent text that is not grounded in facts. PMs reduce it with better source data, retrieval and clear fallbacks.'},
+ {q:'For a fraud-detection feature, missing a real fraud case is far more costly than flagging a good transaction. Which metric do you push up?',o:['Recall','Precision','Page speed','Click-through rate'],a:0,e:'Recall is the share of real cases you catch. When misses are costly, you accept more false alarms to raise it.'},
+ {q:'What is the best way to decide if an AI feature is good enough to launch?',o:['The demo looked great','Engineers feel confident','Score it against a set of real examples with expected answers','Wait for customer complaints'],a:2,e:'An evaluation set of real examples turns opinion into evidence, and lets you compare versions as you improve.'},
+ {q:'What does retrieval-augmented generation (RAG) do?',o:['Trains a new model from scratch','Finds relevant documents and gives them to the model so answers are grounded in your data','Makes the model run offline','Removes the need for any testing'],a:1,e:'RAG retrieves relevant content at question time and passes it to the model along with the question.'},
+ {q:'Why must you keep monitoring an AI feature after launch?',o:['Models improve by themselves','Quality can fall as data and user behaviour change','Monitoring is only for engineers','Launch is the final step'],a:1,e:'Inputs and behaviour drift over time. Monitoring catches quality drops before users do.'},
+ {q:'What mainly drives the cost of using a hosted LLM?',o:['The colour of the interface','Tokens sent and received, multiplied by request volume','Number of Jira tickets','Team size'],a:1,e:'Providers charge per token in and out. Cost per request times requests per month gives your bill, which is why the calculator above matters.'},
+ {q:'Version B of a prompt scores 4.2% against 4.0% for version A, on 40 test cases. What should you say?',o:['B is better, ship it','The sample is too small to conclude. Test on more cases first','A is better','Scores never matter'],a:1,e:'With so few cases, a 0.2 point gap is easily noise. You need enough examples to trust a difference.'},
+ {q:'Which of these is the PM\'s job in responsible AI?',o:['Leave it to legal','Set the quality bar, name the risks, and decide when a human must review','Hide limits from users','Add a disclaimer and move on'],a:2,e:'PMs own the product decision: what quality is acceptable, what can go wrong, and where human review is needed.'}
+];
+Q2[7].o=['Leave it entirely to legal','Hide the limits from users','Set the quality bar, name the risks, and decide when a human must review','Add a disclaimer and move on'];Q2[7].a=2;
+var q2root=$('#q2');
+function startQ2(){Quiz(q2root,Q2,function(s){
+ var sc=s.score||0,rec,msg;
+ if(sc<=3){rec='b1';msg='You are at the start of the AI PM path, which is a good place to begin. Build the habits first.'}
+ else if(sc<=6){rec='b2';msg='You have solid instincts. The next step is structure: evaluation, architecture and launch.'}
+ else{rec='b3';msg='Strong result. You are ready for the full toolkit: templates, workbook and projects to make it real.'}
+ var B=BOOKS[rec];ss('yj_quiz2',sc);$('#qr').value='Quiz2 score '+sc+'/8, recommended '+B.n;
+ q2root.innerHTML='<div class="res"><span class="pill">Your score</span><div class="big">'+sc+'<span style="font-size:1.6rem;color:var(--mut)"> / 8</span></div><h3>'+msg+'</h3><p style="color:#d3def7">Recommended next step: <b>'+B.n+'</b>. '+B.why+'</p><div class="row"><a class="btn buy" href="'+link(rec,'quiz2-'+rec)+'" data-ev="quiz2-buy-'+rec+'">Get it now · '+B.p+'</a><a class="btn alt" href="#free">Unlock 10 free prompts</a><button class="btn alt" type="button" id="rt2">Retake</button></div></div>';
+ $('#rt2').onclick=startQ2;
+},{graded:true})}
+startQ2();
+/* freebie prompts */
+var PR=[
+ ['Research','You are a UX researcher. I am building [product] for [users]. Write a 45-minute interview guide to understand how they currently handle [problem]. Include a warm-up, 10 open questions, follow-up probes, and 3 questions to avoid because they lead the witness.'],
+ ['Research','Here are customer comments (anonymised): [paste]. Group them into themes. For each theme give a name, a count, one representative quote, and a possible root cause. Mark anything you are unsure about.'],
+ ['Research','Act as a sceptical researcher. My assumption is: [assumption]. List 8 ways this could be wrong and a cheap test for each.'],
+ ['Strategy','Create a table comparing [product] with [competitor A] and [competitor B] on target user, pricing model, strengths, weaknesses and positioning. Mark each cell as FACT or GUESS so I know what to verify.'],
+ ['Strategy','Play a board member. Ask me the 10 toughest questions about my strategy for [product], then critique the answers I give.'],
+ ['Requirements','Turn these notes into a one-page PRD with sections: problem, goals, non-goals, users, requirements, success metrics, risks, open questions. Mark missing information as [TBD]. Notes: [paste]'],
+ ['Requirements','Write 8 user stories with acceptance criteria for [feature]. Use the format: As a [user], I want [action], so that [outcome]. Include 2 error cases.'],
+ ['Requirements','List edge cases and failure scenarios for [feature], grouped by user input, system behaviour, permissions, and data.'],
+ ['Requirements','Review this PRD as a senior engineer. Point out unclear requirements, hidden complexity, and missing non-functional needs: [paste]'],
+ ['Research','Summarise this article or report in 150 words, then list 5 claims in it that I should verify elsewhere: [paste]']
+];
+var pp=$('#pp');
+function drawPrompts(){
+ var un=sg('yj_unlocked')==='1';pp.innerHTML='';
+ PR.forEach(function(p,k){
+  var d=document.createElement('div');d.className='pt'+((k>2&&!un)?' lock':'');
+  d.innerHTML='<small></small><p></p><button type="button">Copy prompt</button>';
+  d.children[0].textContent=p[0]+' · '+(k+1);d.children[1].textContent=(k>2&&!un)?'This prompt unlocks when you enter your email below to receive the free pack today.':p[1];
+  d.children[2].onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(p[1]):Promise.reject()).then(function(){b.textContent='Copied'},function(){b.textContent='Select and copy manually'});setTimeout(function(){b.textContent='Copy prompt'},1800)};
+  pp.appendChild(d);
+ });
+}
+drawPrompts();
+/* lead form */
+var f=$('#lead'),fm=$('#fm'),sb=$('#sb');
+f.addEventListener('submit',function(e){
+ e.preventDefault();fm.className='msg';
+ var em=$('#em').value.trim();
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){fm.textContent='Please enter a valid email address.';fm.className='msg err';$('#em').focus();return}
+ if(!$('#cs').checked){fm.textContent='Please tick the box to agree.';fm.className='msg err';return}
+ sb.disabled=true;sb.textContent='Sending...';
+ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){
+  if(!r.ok)throw 0;ss('yj_unlocked','1');drawPrompts();
+  fm.textContent='Done. All 10 prompts are unlocked on the left. Next step: pick your book below.';fm.className='msg ok';
+  sb.textContent='Unlocked';
+  var go=document.createElement('a');go.className='btn buy';go.href='#books';go.textContent='Choose your book';go.style.marginTop='12px';fm.after(go);
+ }).catch(function(){fm.textContent='Something went wrong. Please try again in a moment.';fm.className='msg err';sb.disabled=false;sb.textContent='Unlock the free prompts'});
+});
+/* calculator */
+var cs=['c1','c2','c3','c4','c5'].map(function(id){return document.getElementById(id)});
+function fmt(n){return n>=100?'$'+Math.round(n).toLocaleString('en-US'):'$'+n.toFixed(2)}
+function calc(){
+ var r=+cs[0].value,ti=+cs[1].value,to2=+cs[2].value,pi=+cs[3].value,po=+cs[4].value;
+ $('#v1').textContent=r.toLocaleString('en-US');$('#v2').textContent=ti.toLocaleString('en-US');$('#v3').textContent=to2.toLocaleString('en-US');$('#v4').textContent='$'+pi.toFixed(1);$('#v5').textContent='$'+po.toFixed(1);
+ var per=(ti*pi+to2*po)/1e6,mo=per*r;
+ $('#cm').textContent=fmt(mo);$('#ck').textContent=fmt(per*1000);
+ $('#ct').textContent='About '+fmt(per)+' per request. Would the value per request justify that?';
+}
+cs.forEach(function(c){c.addEventListener('input',calc)});calc();
+/* sticky bar + exit modal */
+var stk=$('#stk');addEventListener('scroll',function(){stk.classList.toggle('on',scrollY>700)},{passive:true});
+var mod=$('#mod'),shown=sg('yj_modal')==='1'||sg('yj_unlocked')==='1';
+function openM(){if(shown)return;shown=true;ss('yj_modal','1');mod.classList.add('on');$('#mx').focus()}
+function closeM(){mod.classList.remove('on')}
+$('#mx').onclick=closeM;$('#mgo').onclick=closeM;mod.addEventListener('click',function(e){if(e.target===mod)closeM()});
+addEventListener('keydown',function(e){if(e.key==='Escape')closeM()});
+document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<5&&scrollY>400)openM()});
+setTimeout(function(){if(scrollY>600)openM()},45000);
+})();
+</script>
+</body>
+</html>
