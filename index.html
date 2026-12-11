@@ -290,15 +290,15 @@ footer a{color:var(--mut)}
       <div class="sl"><label for="c1">Requests per month <span id="v1"></span></label><input id="c1" type="range" min="1000" max="500000" step="1000" value="50000"></div>
       <div class="sl"><label for="c2">Input tokens per request <span id="v2"></span></label><input id="c2" type="range" min="100" max="6000" step="100" value="1500"></div>
       <div class="sl"><label for="c3">Output tokens per request <span id="v3"></span></label><input id="c3" type="range" min="50" max="2000" step="50" value="400"></div>
-      <div class="sl"><label for="c4">Price per 1M input tokens (USD) <span id="v4"></span></label><input id="c4" type="range" min="0.1" max="15" step="0.1" value="3"></div>
-      <div class="sl"><label for="c5">Price per 1M output tokens (USD) <span id="v5"></span></label><input id="c5" type="range" min="0.5" max="75" step="0.5" value="15"></div>
-      <p class="note">Example prices only. Check your provider's current price list.</p>
+      <div class="sl"><label for="c4">Price per 1M input tokens (₹) <span id="v4"></span></label><input id="c4" type="range" min="10" max="1250" step="10" value="250"></div>
+      <div class="sl"><label for="c5">Price per 1M output tokens (₹) <span id="v5"></span></label><input id="c5" type="range" min="50" max="6000" step="50" value="1250"></div>
+      <p class="note">Example prices in rupees only. Check your provider's current price list and convert to ₹.</p>
     </div>
     <div class="co" aria-live="polite">
       <p>Estimated model cost per month</p>
-      <div class="big" id="cm">$0</div>
+      <div class="big" id="cm">₹0</div>
       <hr>
-      <p>Per 1,000 requests</p><div class="big" style="font-size:1.8rem" id="ck">$0</div>
+      <p>Per 1,000 requests</p><div class="big" style="font-size:1.8rem" id="ck">₹0</div>
       <hr>
       <p id="ct" style="color:var(--ink)"></p>
       <a class="btn buy" style="margin-top:18px;width:100%" href="#books" data-ev="calc-cta">Get the full calculator</a>
@@ -489,10 +489,10 @@ f.addEventListener('submit',function(e){
 });
 /* calculator */
 var cs=['c1','c2','c3','c4','c5'].map(function(id){return document.getElementById(id)});
-function fmt(n){return n>=100?'$'+Math.round(n).toLocaleString('en-US'):'$'+n.toFixed(2)}
+function fmt(n){return n>=100?'₹'+Math.round(n).toLocaleString('en-IN'):'₹'+n.toFixed(2)}
 function calc(){
  var r=+cs[0].value,ti=+cs[1].value,to2=+cs[2].value,pi=+cs[3].value,po=+cs[4].value;
- $('#v1').textContent=r.toLocaleString('en-US');$('#v2').textContent=ti.toLocaleString('en-US');$('#v3').textContent=to2.toLocaleString('en-US');$('#v4').textContent='$'+pi.toFixed(1);$('#v5').textContent='$'+po.toFixed(1);
+ $('#v1').textContent=r.toLocaleString('en-IN');$('#v2').textContent=ti.toLocaleString('en-IN');$('#v3').textContent=to2.toLocaleString('en-IN');$('#v4').textContent='₹'+pi.toLocaleString('en-IN');$('#v5').textContent='₹'+po.toLocaleString('en-IN');
  var per=(ti*pi+to2*po)/1e6,mo=per*r;
  $('#cm').textContent=fmt(mo);$('#ck').textContent=fmt(per*1000);
  $('#ct').textContent='About '+fmt(per)+' per request. Would the value per request justify that?';
