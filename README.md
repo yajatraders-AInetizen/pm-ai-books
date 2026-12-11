@@ -10,7 +10,8 @@ Free, practical resources from **Yaja Digital** for product managers who want to
 | File | What it is |
 |---|---|
 | [HOW-TO-USE-THE-BOOKS.md](HOW-TO-USE-THE-BOOKS.md) | Which book to start with, how the three books fit together, and a reading plan for each |
-| [free-pm-prompts.md](free-pm-prompts.md) | 10 copy-ready prompts for research, strategy and requirements |
+| [how-to-write-a-good-prompt.md](how-to-write-a-good-prompt.md) | The 7 building blocks of an effective AI prompt, with a weak vs good example and a reusable template |
+| [free-pm-prompts.md](free-pm-prompts.md) | 10 copy-ready prompts for research, strategy and requirements, written with the 7 elements |
 | [prd-one-page-template.md](prd-one-page-template.md) | A one-page product requirements template you can copy |
 | [ai-feature-eval-set-sample.csv](ai-feature-eval-set-sample.csv) | A sample evaluation set (test cases with expected answers) for an AI feature |
 | [ai-cost-estimate-worksheet.md](ai-cost-estimate-worksheet.md) | A worked example of estimating what an AI feature costs to run |

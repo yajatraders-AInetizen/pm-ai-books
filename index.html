@@ -105,11 +105,11 @@ nav{position:sticky;top:0;z-index:30;background:rgba(11,21,48,.9);backdrop-filte
 /* freebies */
 .fb>.card{position:sticky;top:90px}
 .fb{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;align-items:start}
-@media(max-width:900px){.fb{grid-template-columns:1fr}}
+@media(max-width:900px){.fb{grid-template-columns:1fr}.bg2{grid-template-columns:1fr!important}}
 .pp{display:grid;gap:12px}
 .pt{background:#0e1c40;border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative}
 .pt small{color:var(--teal2);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.72rem}
-.pt p{margin:6px 0 10px;font-size:.96rem;color:#dbe6ff}
+.pt p{margin:6px 0 10px;font-size:.93rem;color:#dbe6ff;white-space:pre-line}
 .pt button{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 12px;font:600 .82rem var(--fb);cursor:pointer}
 .pt button:hover{border-color:var(--teal)}
 .pt.lock p{filter:blur(6px);user-select:none;pointer-events:none}
@@ -165,7 +165,7 @@ footer a{color:var(--mut)}
 
 <nav><div class="w nv">
   <a class="logo" href="#top"><i>YJ</i>Yaja Digital</a>
-  <div class="nl"><a class="t" href="#quiz">Find your book</a><a class="t" href="#free">Free prompts</a><a class="t" href="#github">Free resources</a><a class="t" href="#books">Books</a><a class="t" href="#faq">FAQ</a>
+  <div class="nl"><a class="t" href="#quiz">Find your book</a><a class="t" href="#guide">Prompt guide</a><a class="t" href="#free">Free prompts</a><a class="t" href="#github">Free resources</a><a class="t" href="#books">Books</a><a class="t" href="#faq">FAQ</a>
   <a class="btn buy" href="#books">Get the books</a></div>
 </div></nav>
 
@@ -201,10 +201,26 @@ footer a{color:var(--mut)}
   <div class="card quiz" id="q1" aria-live="polite"></div>
 </div></section>
 
-<section id="free" style="background:var(--navy2)"><div class="w">
+<section id="guide" style="background:var(--navy2)"><div class="w">
+  <p class="eyebrow">Prompt guide</p>
+  <h2>The 7 building blocks of an effective AI prompt</h2>
+  <p class="lead">A good prompt contains clear instructions, relevant context, specific expectations and a defined output format. Think of a prompt as a mini project brief: the better the brief, the more useful the AI output.</p>
+  <div class="files"><div class="fl"><span class="pill">1</span><b style="margin-top:8px">Role</b><span style="display:block;margin-bottom:8px">Who should the AI act as?</span><span style="color:var(--ink);font-style:italic">Example: Act as an experienced Product Manager with 15 years of experience.</span></div><div class="fl"><span class="pill">2</span><b style="margin-top:8px">Context</b><span style="display:block;margin-bottom:8px">What does the AI need to know?</span><span style="color:var(--ink);font-style:italic">Example: We are developing a mobile banking application for young professionals.</span></div><div class="fl"><span class="pill">3</span><b style="margin-top:8px">Objective</b><span style="display:block;margin-bottom:8px">What do you want to achieve?</span><span style="color:var(--ink);font-style:italic">Example: Identify the top five features that can improve customer engagement.</span></div><div class="fl"><span class="pill">4</span><b style="margin-top:8px">Instructions</b><span style="display:block;margin-bottom:8px">What should the AI do?</span><span style="color:var(--ink);font-style:italic">Example: Analyse customer needs, identify pain points, and prioritise features based on business value.</span></div><div class="fl"><span class="pill">5</span><b style="margin-top:8px">Constraints</b><span style="display:block;margin-bottom:8px">What should it avoid or follow?</span><span style="color:var(--ink);font-style:italic">Example: Consider a limited development budget. Do not make unsupported assumptions.</span></div><div class="fl"><span class="pill">6</span><b style="margin-top:8px">Output format</b><span style="display:block;margin-bottom:8px">How should the answer look?</span><span style="color:var(--ink);font-style:italic">Example: Present the findings in a table with feature, customer value, business impact, and priority.</span></div><div class="fl"><span class="pill">7</span><b style="margin-top:8px">Quality criteria</b><span style="display:block;margin-bottom:8px">What makes the answer good?</span><span style="color:var(--ink);font-style:italic">Example: Make recommendations practical, measurable, and suitable for presentation to senior management.</span></div></div>
+  <div class="bg2" style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px">
+    <div class="card"><span class="pill" style="background:rgba(255,138,128,.16);color:var(--bad)">Weak prompt</span><p style="margin-top:14px;font-size:1.05rem">"Create a PRD for a banking app."</p></div>
+    <div class="card"><span class="pill">Improved prompt</span><p style="margin-top:14px;font-size:.95rem;color:#dbe6ff">"Act as a Senior Product Manager. We are building a mobile banking application for professionals aged 22 to 35. Create a detailed PRD for a personal expense-tracking feature. Include the problem statement, target users, user personas, functional requirements, non-functional requirements, user stories, acceptance criteria, success metrics, dependencies, and risks. Assume a three-month development timeline. Present the document in a professional format suitable for engineering, design, and business stakeholders. Clearly identify any assumptions."</p></div>
+  </div>
+  <div class="card" style="margin-top:20px"><h3>A reusable prompt formula</h3>
+    <p style="margin-top:10px;font-family:var(--fd);font-weight:800;font-size:1.15rem;color:var(--gold)" id="pf">ROLE + CONTEXT + OBJECTIVE + INSTRUCTIONS + CONSTRAINTS + OUTPUT FORMAT + QUALITY</p>
+    <div class="row"><button class="btn teal" type="button" id="pfc">Copy prompt formula</button></div>
+    <p class="lead" style="font-size:1rem">One advanced tip: do not expect the perfect answer in one attempt. Treat prompting as a conversation: generate, review, challenge, refine and validate.</p>
+  </div>
+</div></section>
+
+<section id="free"><div class="w">
   <p class="eyebrow">Free</p>
   <h2>10 free prompts for product managers</h2>
-  <p class="lead">Taken from the 60-prompt library in Book 1. Copy the first three now. Enter your email to unlock the other seven.</p>
+  <p class="lead">Each prompt is built with the 7 elements above. Copy the first three now. Enter your email to unlock the other seven. Book 1 has the full library of 60.</p>
   <div class="fb">
     <div class="pp" id="pp"></div>
     <div class="card">
@@ -447,19 +463,9 @@ function startQ2(){Quiz(q2root,Q2,function(s){
  $('#rt2').onclick=startQ2;
 },{graded:true})}
 startQ2();
+var pfc=$('#pfc');pfc.onclick=function(){var t=$('#pf').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){pfc.textContent='Copied'},function(){pfc.textContent='Select and copy manually'});setTimeout(function(){pfc.textContent='Copy prompt formula'},1800)};
 /* freebie prompts */
-var PR=[
- ['Research','You are a UX researcher. I am building [product] for [users]. Write a 45-minute interview guide to understand how they currently handle [problem]. Include a warm-up, 10 open questions, follow-up probes, and 3 questions to avoid because they lead the witness.'],
- ['Research','Here are customer comments (anonymised): [paste]. Group them into themes. For each theme give a name, a count, one representative quote, and a possible root cause. Mark anything you are unsure about.'],
- ['Research','Act as a sceptical researcher. My assumption is: [assumption]. List 8 ways this could be wrong and a cheap test for each.'],
- ['Strategy','Create a table comparing [product] with [competitor A] and [competitor B] on target user, pricing model, strengths, weaknesses and positioning. Mark each cell as FACT or GUESS so I know what to verify.'],
- ['Strategy','Play a board member. Ask me the 10 toughest questions about my strategy for [product], then critique the answers I give.'],
- ['Requirements','Turn these notes into a one-page PRD with sections: problem, goals, non-goals, users, requirements, success metrics, risks, open questions. Mark missing information as [TBD]. Notes: [paste]'],
- ['Requirements','Write 8 user stories with acceptance criteria for [feature]. Use the format: As a [user], I want [action], so that [outcome]. Include 2 error cases.'],
- ['Requirements','List edge cases and failure scenarios for [feature], grouped by user input, system behaviour, permissions, and data.'],
- ['Requirements','Review this PRD as a senior engineer. Point out unclear requirements, hidden complexity, and missing non-functional needs: [paste]'],
- ['Research','Summarise this article or report in 150 words, then list 5 claims in it that I should verify elsewhere: [paste]']
-];
+var PR=[["Research", "Role: Act as an experienced UX researcher.\nContext: I am building [product] for [users]. I want to understand how they handle [problem] today.\nObjective: Run a 45-minute discovery interview that surfaces real behaviour, not opinions.\nInstructions: Write an interview guide with a warm-up, 10 open questions in a logical order, and follow-up probes for each.\nConstraints: Avoid leading or hypothetical questions. List 3 questions to avoid and explain why.\nOutput format: Sections with timings, numbered questions, and probes as sub-bullets.\nQuality criteria: A new researcher could run the session from this guide alone."], ["Research", "Role: Act as a customer insights analyst.\nContext: Below are anonymised customer comments about [product]: [paste comments].\nObjective: Find the main themes and their likely root causes.\nInstructions: Group the comments into themes. For each theme give a name, a count, one representative quote and a possible root cause.\nConstraints: Use only the comments provided. Mark anything uncertain as [UNSURE]. Do not invent numbers.\nOutput format: A table with theme, count, quote, root cause and confidence.\nQuality criteria: Themes are distinct, and each is backed by evidence a stakeholder can check."], ["Research", "Role: Act as a sceptical researcher who challenges product assumptions.\nContext: We are working on [product or feature] and we believe: [assumption].\nObjective: Find out how this assumption could be wrong before we invest further.\nInstructions: List 8 ways the assumption could be wrong, and a cheap, fast test for each.\nConstraints: Each test must take under two weeks and need little budget. Do not make unsupported claims.\nOutput format: A table with risk, why it matters, cheapest test, and the signal that would change our mind.\nQuality criteria: Each test is specific enough to start next week."], ["Research", "Role: Act as a careful research analyst.\nContext: I need to brief my team on the article or report below: [paste text].\nObjective: Give a fast, reliable summary and show what needs verifying.\nInstructions: Summarise it in 150 words. Then list the 5 claims most worth verifying elsewhere, with a reason for each.\nConstraints: Use only the text provided. Do not add outside facts. Keep any quotation to a short phrase.\nOutput format: One summary paragraph, then a numbered list of claims with reasons.\nQuality criteria: Neutral, accurate, and clear to someone who has not read the source."], ["Strategy", "Role: Act as a product strategist.\nContext: We are positioning [product] against [competitor A] and [competitor B] for [target users].\nObjective: Compare the three products to find gaps and opportunities.\nInstructions: Compare them on target user, pricing model, strengths, weaknesses and positioning.\nConstraints: Label every cell FACT (known and checkable) or GUESS (your inference). Do not invent prices or features.\nOutput format: A comparison table, followed by 3 key takeaways.\nQuality criteria: Guesses are clearly marked so I can verify them before sharing."], ["Strategy", "Role: Act as a demanding board member with experience in [industry].\nContext: I am presenting my strategy for [product]: [summary of strategy].\nObjective: Stress-test the strategy before I present it.\nInstructions: Ask me the 10 toughest questions, one at a time. After each answer I give, critique it and point out weaknesses.\nConstraints: Be direct and constructive. Focus on market, financials, risk and execution.\nOutput format: Ask question 1 only, then wait for my answer.\nQuality criteria: Questions are ones a real board would ask."], ["Requirements", "Role: Act as a senior product manager.\nContext: These are notes from our discussion about [feature]: [paste notes].\nObjective: Turn the notes into a one-page PRD for engineering, design and business stakeholders.\nInstructions: Include the problem, goals, non-goals, users, requirements, success metrics, risks and open questions.\nConstraints: Use only the notes. Mark missing information as [TBD] and list your assumptions.\nOutput format: One page with headings and a requirements table (ID, requirement, priority).\nQuality criteria: Clear, testable, and free of invented detail."], ["Requirements", "Role: Act as a product owner who writes clear backlog items.\nContext: We are building [feature] for [users] in [product].\nObjective: Create user stories the team can estimate and build.\nInstructions: Write 8 stories in the format \"As a [user], I want [action], so that [outcome]\". Give each acceptance criteria in Given / When / Then form. Include 2 error cases.\nConstraints: One outcome per story. Avoid solution detail unless it is necessary.\nOutput format: A numbered list with the criteria as sub-bullets.\nQuality criteria: Each story is independent, testable and small enough for one sprint."], ["Requirements", "Role: Act as a QA lead with a product mindset.\nContext: Feature: [feature]. Users: [users].\nObjective: Surface edge cases and failure scenarios before development starts.\nInstructions: List them grouped by user input, system behaviour, permissions and data.\nConstraints: Keep scenarios realistic and skip far-fetched ones. Flag the 3 highest-risk cases.\nOutput format: A table with group, scenario, expected behaviour and risk (High / Medium / Low).\nQuality criteria: Covers failures the team might not think of on its own."], ["Requirements", "Role: Act as a senior engineer reviewing a PRD.\nContext: The PRD is below: [paste PRD].\nObjective: Find anything that would block or slow down delivery.\nInstructions: Identify unclear requirements, hidden complexity, and missing non-functional needs such as performance, security, privacy, scalability and monitoring.\nConstraints: Reference the specific section for each point. Do not rewrite the PRD.\nOutput format: A table with section, issue, why it matters, and the question to ask the PM.\nQuality criteria: Specific and actionable enough to discuss in a review meeting."]];
 var pp=$('#pp');
 function drawPrompts(){
  var un=sg('yj_unlocked')==='1';pp.innerHTML='';
@@ -480,12 +486,18 @@ f.addEventListener('submit',function(e){
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){fm.textContent='Please enter a valid email address.';fm.className='msg err';$('#em').focus();return}
  if(!$('#cs').checked){fm.textContent='Please tick the box to agree.';fm.className='msg err';return}
  sb.disabled=true;sb.textContent='Sending...';
- fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){
-  if(!r.ok)throw 0;ss('yj_unlocked','1');drawPrompts();
-  fm.textContent='Done. All 10 prompts are unlocked on the left. Next step: pick your book below.';fm.className='msg ok';
+ function done(saved){
+  ss('yj_unlocked','1');drawPrompts();
+  fm.textContent=saved?'Done. All 10 prompts are unlocked on the left. Next step: pick your book below.':'Your prompts are unlocked on the left. We could not save your email just now, so please try again later if you want our tips.';fm.className='msg ok';
   sb.textContent='Unlocked';
   var go=document.createElement('a');go.className='btn buy';go.href='#books';go.textContent='Choose your book';go.style.marginTop='12px';fm.after(go);
- }).catch(function(){fm.textContent='Something went wrong. Please try again in a moment.';fm.className='msg err';sb.disabled=false;sb.textContent='Unlock the free prompts'});
+ }
+ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){
+  if(!r.ok)throw 'bad';done(true);
+ }).catch(function(e){
+  if(e==='bad'){fm.textContent='Something went wrong. Please check your email address and try again.';fm.className='msg err';sb.disabled=false;sb.textContent='Unlock the free prompts'}
+  else{done(false)}
+ });
 });
 /* calculator */
 var cs=['c1','c2','c3','c4','c5'].map(function(id){return document.getElementById(id)});
